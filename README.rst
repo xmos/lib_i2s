@@ -6,7 +6,7 @@ lib_i2s: I²S/TDM library
 
 :vendor: XMOS
 :version: 6.0.1
-:scope: General Use
+:scope: General use
 :description: I²S/TDM controller ("master") and target ("slave")
 :category: Audio
 :keywords: Audio, PCM
@@ -37,36 +37,36 @@ and can act either act as I²S `controller` (previously termed `master`) or `tar
 Features
 ********
 
- * I²S `controller`, TDM `controller` and I²S `target` modes.
- * Supports multiple input and output data lines.
- * standard I²S, left justified or right justified data modes for I²S.
- * Multiple formats of TDM synchronisation signal supported.
- * Sample rates up to 384 kHz (TDM limited to 192 kHz).
- * Up to 32 channels in/32 channels out (depending on sample rate and protocol).
+* I²S `controller`, TDM `controller` and I²S `target` modes.
+* Supports multiple input and output data lines.
+* standard I²S, left justified or right justified data modes for I²S.
+* Multiple formats of TDM synchronisation signal supported.
+* Sample rates up to 384 kHz (TDM limited to 192 kHz).
+* Up to 32 channels in/32 channels out (depending on sample rate and protocol).
 
 ************
 Known issues
 ************
 
- * I²S target cannot support > 96 kHz on a 4-bit port (`#141 <https://github.com/xmos/lib_i2s/issues/141>`_)
+* I²S target cannot support > 96 kHz on a 4-bit port (`#141 <https://github.com/xmos/lib_i2s/issues/141>`_)
 
 ****************
 Development repo
 ****************
 
- * `https://github.com/xmos/lib_i2s <https://github.com/xmos/lib_i2s>`_
+* `lib_i2s <https://www.github.com/xmos/lib_i2s>`_ (https://www.github.com/xmos/lib_i2s)
 
 **************
 Required tools
 **************
 
- * XMOS XTC Tools: 15.3.0
+* XMOS XTC Tools: 15.3.1
 
 *********************************
 Required libraries (dependencies)
 *********************************
 
- * lib_xassert (www.github.com/xmos/lib_xassert)
+* lib_xassert (https://www.xmos.com/libraries/lib_xassert)
 
 *************************
 Related application notes
@@ -74,13 +74,17 @@ Related application notes
 
 The following application notes use this library:
 
- * `AN02016: Integrating Audio Weaver (AWE) Core into USB Audio <https://www.xmos.com/file/an02016>`_
- * `AN02003: SPDIF/ADAT/I2S Receive to I²S Slave Bridge with ASRC <https://www.xmos.com/file/an02003>`_
+* `AN02016: Integrating Audio Weaver (AWE) Core into USB Audio <https://www.xmos.com/application-notes/an02016>`_
+* `AN02003: SPDIF/ADAT/I2S Receive to I²S Slave Bridge with ASRC <https://www.xmos.com/application-notes/an02003>`_
 
 *******
 Support
 *******
 
 This package is supported by XMOS Ltd. Issues can be raised against the software at
-`www.xmos.com/support <https://www.xmos.com/support>`_
+`www.xmos.com/support <https://www.xmos.com/support>`_ or using GitHub `issues <https://github.com/xmos-innovation/lib_i2s/issues>`_.
+
+
+
+
 
